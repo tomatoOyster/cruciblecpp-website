@@ -2,6 +2,14 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.6.0 — 2026-12-02
+
+### Added
+
+- V3.1.3 downloads, SHA-256 values and release links.
+- Anonymous telemetry and admin dashboard release notes.
+- V3.1.3 changelog entries.
+
 ## v1.5.0 — 2026-12-02
 
 ### Added
