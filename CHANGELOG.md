@@ -2,6 +2,15 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.5.0 — 2026-12-02
+
+### Added
+
+- V3.1.2 downloads, SHA-256 values and release links.
+- V3.1.2 and V3.1.1 changelog entries.
+- Chinese and English download pages updated; all locale download pages now point at v3.1.2.
+- Other locale indexes received the current version bump to 3.1.2.
+
 ## v1.4.0 — 2026-11-26
 
 ### Added
