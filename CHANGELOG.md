@@ -2,6 +2,14 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.13.0 — 2026-12-02
+
+### Fixed
+
+- Admin sessions persist in SQLite across service restarts.
+- Runtime announcement, policy and update manifest files are excluded from website deployments.
+- Announcement and policy backups moved outside the web root.
+
 ## v1.12.0 — 2026-12-02
 
 ### Changed
