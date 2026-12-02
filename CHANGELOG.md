@@ -2,6 +2,12 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.15.0 — 2026-12-03
+
+### Changed
+
+- Usernames can be changed at most once per China Standard Time day.
+
 ## v1.14.0 — 2026-12-03
 
 ### Added
