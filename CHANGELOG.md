@@ -2,6 +2,13 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.14.0 — 2026-12-03
+
+### Added
+
+- Device-bound random IDs, usernames with uniqueness checks, daily ID-change requests and admin approval.
+- Usernames are visible in the admin user list and CSV export.
+
 ## v1.13.0 — 2026-12-02
 
 ### Fixed
