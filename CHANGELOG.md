@@ -2,6 +2,12 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.8.0 — 2026-12-02
+
+### Added
+
+- Rebuilt admin console: sidebar layout, KPI cards, 14-day activity chart, user search/sort/pagination, feedback inbox with status management, mobile layout and auto-refresh.
+
 ## v1.7.0 — 2026-12-02
 
 ### Added

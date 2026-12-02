@@ -135,7 +135,7 @@ g++ -std=c++20 build\main.i -o build\main.exe</div>
           
           <h2 id="feedback-admin">Feedback and admin console</h2>
           <p>In the GUI, open Settings and expand “意见反馈” (Feedback) below the color palette to submit a message directly. No web page or email client is required. Feedback is stored with the anonymous install ID, version and platform; source code, paths and file contents are not attached.</p>
-          <p>The public admin source archive contains only <code>server.py</code>, the systemd unit and deployment notes. It excludes <code>config.json</code>, the database and logs, so it contains no plaintext password:</p>
+          <p>The admin console now includes a real-time dashboard with sidebar navigation, KPI cards, a 14-day activity chart, user search/sort/pagination, a feedback inbox with status management, mobile layout and auto-refresh. The public admin source archive contains only <code>server.py</code>, the systemd unit and deployment notes. It excludes <code>config.json</code>, the database and logs, so it contains no plaintext password:</p>
           <p><a href="/downloads/cruciblecpp-admin-source.zip">Download admin source archive</a></p>
 
 <div class="note warn" style="margin-top:34px">CrucibleCpp is a preprocessor, not a compiler. It does not handle code generation, optimization, linking, or parsing GCC's internal binary PCH format.</div>
