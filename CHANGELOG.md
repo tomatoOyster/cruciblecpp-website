@@ -2,6 +2,13 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.10.0 — 2026-12-02
+
+### Added
+
+- Admin version control and forced-update policy for GUI clients.
+- Six dashboard themes and announcement editor.
+
 ## v1.9.0 — 2026-12-02
 
 ### Added
