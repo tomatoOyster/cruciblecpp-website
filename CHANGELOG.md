@@ -2,6 +2,13 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.16.0 — 2026-12-03
+
+### Added
+
+- Admin forced username changes, GUI/GUI+CLI bans, unban time and reason.
+- Client ban notice with appeal form; admin ban appeal review.
+
 ## v1.15.0 — 2026-12-03
 
 ### Changed
