@@ -2,6 +2,13 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.7.0 — 2026-12-02
+
+### Added
+
+- V3.1.4 auto-update release and downloads.
+- Startup update check and square update dialog.
+
 ## v1.6.0 — 2026-12-02
 
 ### Added
