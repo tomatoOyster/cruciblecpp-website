@@ -2,6 +2,12 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.12.0 — 2026-12-02
+
+### Changed
+
+- Pure white is now the default admin theme; login page uses the same white/black treatment.
+
 ## v1.11.0 — 2026-12-02
 
 ### Added
