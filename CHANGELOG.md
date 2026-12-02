@@ -2,6 +2,12 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.9.0 — 2026-12-02
+
+### Added
+
+- Admin console v3: six themes, announcement editor, user detail drawer, version distribution, system status, CSV export, chart range selector and feedback status management.
+
 ## v1.8.0 — 2026-12-02
 
 ### Added
