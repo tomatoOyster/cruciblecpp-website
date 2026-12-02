@@ -2,6 +2,14 @@
 
 All notable changes to the CrucibleCpp website.
 
+## v1.7.0 — 2026-12-02
+
+### Added
+
+- Feedback form documentation in the Chinese and English docs.
+- Public admin source archive, excluding password config, database and logs.
+- No preprocessor Release was published with this website update.
+
 ## v1.6.0 — 2026-12-02
 
 ### Added

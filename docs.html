@@ -155,7 +155,13 @@ g++ -std=c++20 build\main.i -o build\main.exe</div>
           <h3>输出无法被 GCC 编译</h3>
           <p>先确认预处理和编译使用的是同一个 GCC 版本与 <code>-std</code>。再用“CrucibleCpp 生成的 .i”单独编译，确认问题是否来自预处理阶段。</p>
 
-          <div class="note warn" style="margin-top:34px">CrucibleCpp 是预处理器，不是编译器。它不负责代码生成、优化、链接和 GCC 二进制 PCH 的内部格式解析。</div>
+          
+          <h2 id="feedback-admin">意见反馈与管理后台</h2>
+          <p>GUI 设置 → “颜色与调色盘”下方的“意见反馈”可以直接输入内容并提交，不需要跳转网页或使用邮箱。反馈会连同匿名安装 ID、版本和平台保存到管理后台；不会附加源码、文件路径或文件名。</p>
+          <p>管理后台需要密码访问。公开的管理后台源码包只包含 <code>server.py</code>、systemd 服务和部署说明，不包含 <code>config.json</code>、数据库或日志，因此不包含密码明文：</p>
+          <p><a href="/downloads/cruciblecpp-admin-source.zip">下载管理后台源码包</a></p>
+
+<div class="note warn" style="margin-top:34px">CrucibleCpp 是预处理器，不是编译器。它不负责代码生成、优化、链接和 GCC 二进制 PCH 的内部格式解析。</div>
         </div>
       </div>
     </div>
